@@ -1,6 +1,6 @@
 Poke-guesser bot recognizes commands from Admins, Mods, and players. 
 
-## Admin Commands
+# Admin Commands
 
 Full list of admin commands is shown below. Do not type the < > characters.
 
@@ -34,7 +34,7 @@ Full list of admin commands is shown below. Do not type the < > characters.
 
 `/settings help`: Shows help for `/settings`-Subcommands.
 
-## Mod Commands
+# Mod Commands
 
 Full list of mod commands is shown below. Do not type the < > characters.
 
@@ -50,7 +50,7 @@ Full list of mod commands is shown below. Do not type the < > characters.
 
 `/mod score set <user>`: Resets the score of a user to 0.
 
-## Player Commands
+# Player Commands
 
 Player commands have the prefix `$`
 
