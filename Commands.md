@@ -52,8 +52,6 @@ Full list of mod commands is shown below. Do not type the < > characters.
 
 # Player Commands
 
-Player commands have the prefix `$`
-
 Full list of player commands is shown below. Do not include the < > characters. 
 
 `/help <type:admin|mod|player>`: Shows Admin, Mod and Player commands. 
